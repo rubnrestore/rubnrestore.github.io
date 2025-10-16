@@ -1,0 +1,710 @@
+HTTrack3.49-2 launched on Wed, 15 Oct 2025 21:12:14 at https://deltalibraries.org/
+(httrack https://deltalibraries.org/ -O /Users/affectionavacado/Websites/deltalibraries.org )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:15:04	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deltalibraries.org/xmlrpc.php?rsd (from https://deltalibraries.org/)
+21:15:04	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deltalibraries.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeltalibraries.org%2F (from https://deltalibraries.org/)
+21:15:04	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deltalibraries.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeltalibraries.org%2F&format=xml (from https://deltalibraries.org/)
+21:15:06	Warning: 	Moved Permanently for deltalibraries.org/robots.txt
+21:15:06	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/robots.txt and https://deltalibraries.org/robots.txt
+21:15:06	Warning: 	Warning moved treated for deltalibraries.org/robots.txt (real one is https://deltalibraries.org/robots.txt)
+21:15:06	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA
+21:15:06	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA and https://deltalibraries.org/?wordfence_lh=1&hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA
+21:15:06	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA to https://deltalibraries.org/?wordfence_lh=1&hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA
+21:29:06	Warning: 	Moved Permanently for https://deltalibraries.org/support/
+21:29:06	Warning: 	File has moved from https://deltalibraries.org/support/ to https://deltalibraries.org/support-us/
+21:29:06	Warning: 	Moved Permanently for https://deltalibraries.org/forms/get-a-library/
+21:29:06	Warning: 	File has moved from https://deltalibraries.org/forms/get-a-library/ to https://deltalibraries.org/forms/get-a-library-card/
+21:32:12	Error: 	"Bad Request" (400) at link https://deltalibraries.org/wp-admin/admin-ajax.php (from https://deltalibraries.org/)
+21:32:17	Warning: 	File not parsed, looks like binary: https://deltalibraries.org/wp-content/plugins/revslider/public/assets/css/openhand.cur
+21:32:17	Warning: 	File not parsed, looks like binary: https://deltalibraries.org/wp-content/plugins/revslider/public/assets/css/closedhand.cur
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.eot?f6ud62 (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.ttf?f6ud62 (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.woff?f6ud62 (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_icons_v2/fonts/vcpb-plugin-icons.svg?f6ud62 (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/images/toggle_open.png (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/images/toggle_close.png (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_grid/vc_grid_v1.eot?-9hbgac (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_grid/vc_grid_v1.eot? (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_grid/vc_grid_v1.woff?-9hbgac (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_grid/vc_grid_v1.ttf?-9hbgac (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/fonts/vc_grid/vc_grid_v1.svg?-9hbgac (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/images/spinner.gif (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/vc/tick.png (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/themes/salient/css/build/vc/remove.png (from https://deltalibraries.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=17.1.0)
+21:32:17	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deltalibraries.org/xmlrpc.php?rsd (from https://deltalibraries.org/)
+21:32:17	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deltalibraries.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeltalibraries.org%2F (from https://deltalibraries.org/)
+21:32:17	Warning: 	Moved Permanently for https://deltalibraries.org/?wordfence_lh=1%26hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA
+21:32:17	Warning: 	File has moved from https://deltalibraries.org/?wordfence_lh=1%26hid=6CE1CFBDCA2ACE9ECA9178ECAE7064BA to https://deltalibraries.org/?wordfence_lh=1%26hid%3D6CE1CFBDCA2ACE9ECA9178ECAE7064BA
+21:32:51	Warning: 	Moved Permanently for https://deltalibraries.org/?p=34
+21:32:51	Warning: 	File has moved from https://deltalibraries.org/?p=34 to https://deltalibraries.org/cedaredge/
+21:32:51	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=42CA3AEF91F57367C225B2E211869BBF
+21:32:51	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=42CA3AEF91F57367C225B2E211869BBF and https://deltalibraries.org/?wordfence_lh=1&hid=42CA3AEF91F57367C225B2E211869BBF
+21:32:51	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=42CA3AEF91F57367C225B2E211869BBF to https://deltalibraries.org/?wordfence_lh=1&hid=42CA3AEF91F57367C225B2E211869BBF
+21:32:51	Error: 	"Bad Request" (400) at link https://deltalibraries.org/wp-json/tribe/views/v2/html (from https://deltalibraries.org/cedaredge/)
+21:33:05	Error: 	Exit requested by shell or user
+21:33:07	Warning: 	Moved Permanently for https://deltalibraries.org/?p=36
+21:33:07	Warning: 	File has moved from https://deltalibraries.org/?p=36 to https://deltalibraries.org/crawford/
+21:33:07	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=A4658E465D69E355092A6CD1FECCA1A7
+21:33:07	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=A4658E465D69E355092A6CD1FECCA1A7 and https://deltalibraries.org/?wordfence_lh=1&hid=A4658E465D69E355092A6CD1FECCA1A7
+21:33:07	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=A4658E465D69E355092A6CD1FECCA1A7 to https://deltalibraries.org/?wordfence_lh=1&hid=A4658E465D69E355092A6CD1FECCA1A7
+21:33:08	Warning: 	Moved Permanently for https://deltalibraries.org/?p=30
+21:33:08	Warning: 	File has moved from https://deltalibraries.org/?p=30 to https://deltalibraries.org/delta/
+21:33:08	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=D659AB869A371078E683FE3F0D716C9C
+21:33:08	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=D659AB869A371078E683FE3F0D716C9C and https://deltalibraries.org/?wordfence_lh=1&hid=D659AB869A371078E683FE3F0D716C9C
+21:33:08	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=D659AB869A371078E683FE3F0D716C9C to https://deltalibraries.org/?wordfence_lh=1&hid=D659AB869A371078E683FE3F0D716C9C
+21:33:10	Warning: 	Moved Permanently for https://deltalibraries.org/?p=38
+21:33:10	Warning: 	File has moved from https://deltalibraries.org/?p=38 to https://deltalibraries.org/hotchkiss/
+21:33:10	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=7B1F980316D7BFB3BBA5BB027408380F
+21:33:10	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=7B1F980316D7BFB3BBA5BB027408380F and https://deltalibraries.org/?wordfence_lh=1&hid=7B1F980316D7BFB3BBA5BB027408380F
+21:33:10	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=7B1F980316D7BFB3BBA5BB027408380F to https://deltalibraries.org/?wordfence_lh=1&hid=7B1F980316D7BFB3BBA5BB027408380F
+21:33:10	Warning: 	Moved Permanently for https://deltalibraries.org/?p=32
+21:33:10	Warning: 	File has moved from https://deltalibraries.org/?p=32 to https://deltalibraries.org/paonia/
+21:33:10	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=AC584992E8EFAED8771FF4894E79054C
+21:33:10	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=AC584992E8EFAED8771FF4894E79054C and https://deltalibraries.org/?wordfence_lh=1&hid=AC584992E8EFAED8771FF4894E79054C
+21:33:10	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=AC584992E8EFAED8771FF4894E79054C to https://deltalibraries.org/?wordfence_lh=1&hid=AC584992E8EFAED8771FF4894E79054C
+21:33:11	Warning: 	Moved Permanently for https://deltalibraries.org/?p=8893
+21:33:11	Warning: 	File has moved from https://deltalibraries.org/?p=8893 to https://deltalibraries.org/contact-us/
+21:33:12	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=BE8AD4F1BF3A026DC4BA509763D78956
+21:33:12	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=BE8AD4F1BF3A026DC4BA509763D78956 and https://deltalibraries.org/?wordfence_lh=1&hid=BE8AD4F1BF3A026DC4BA509763D78956
+21:33:12	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=BE8AD4F1BF3A026DC4BA509763D78956 to https://deltalibraries.org/?wordfence_lh=1&hid=BE8AD4F1BF3A026DC4BA509763D78956
+21:33:13	Warning: 	Moved Permanently for https://deltalibraries.org/?p=24
+21:33:13	Warning: 	File has moved from https://deltalibraries.org/?p=24 to https://deltalibraries.org/kids/
+21:33:13	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=07FA8321B9946D4CA89D77D022581F7E
+21:33:13	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=07FA8321B9946D4CA89D77D022581F7E and https://deltalibraries.org/?wordfence_lh=1&hid=07FA8321B9946D4CA89D77D022581F7E
+21:33:13	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=07FA8321B9946D4CA89D77D022581F7E to https://deltalibraries.org/?wordfence_lh=1&hid=07FA8321B9946D4CA89D77D022581F7E
+21:33:13	Warning: 	Moved Permanently for https://deltalibraries.org/?p=26
+21:33:13	Warning: 	File has moved from https://deltalibraries.org/?p=26 to https://deltalibraries.org/teens/
+21:33:13	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=25A589884404F467FD154936626F7E10
+21:33:13	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=25A589884404F467FD154936626F7E10 and https://deltalibraries.org/?wordfence_lh=1&hid=25A589884404F467FD154936626F7E10
+21:33:13	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=25A589884404F467FD154936626F7E10 to https://deltalibraries.org/?wordfence_lh=1&hid=25A589884404F467FD154936626F7E10
+21:33:14	Warning: 	Moved Permanently for https://deltalibraries.org/?p=28
+21:33:14	Warning: 	File has moved from https://deltalibraries.org/?p=28 to https://deltalibraries.org/adults/
+21:33:14	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=80A7ED5CB7B3BABA50DDDBC0D1A0E937
+21:33:14	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=80A7ED5CB7B3BABA50DDDBC0D1A0E937 and https://deltalibraries.org/?wordfence_lh=1&hid=80A7ED5CB7B3BABA50DDDBC0D1A0E937
+21:33:14	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=80A7ED5CB7B3BABA50DDDBC0D1A0E937 to https://deltalibraries.org/?wordfence_lh=1&hid=80A7ED5CB7B3BABA50DDDBC0D1A0E937
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=100822
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=100822 to https://deltalibraries.org/all-ages-family/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=FD3594BC4EDA5264D3F3C4FAB1F2602F
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=FD3594BC4EDA5264D3F3C4FAB1F2602F and https://deltalibraries.org/?wordfence_lh=1&hid=FD3594BC4EDA5264D3F3C4FAB1F2602F
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=FD3594BC4EDA5264D3F3C4FAB1F2602F to https://deltalibraries.org/?wordfence_lh=1&hid=FD3594BC4EDA5264D3F3C4FAB1F2602F
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=18
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=18 to https://deltalibraries.org/story-time/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=5B7332C6F3548C7E466888BBAB1C5C78
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=5B7332C6F3548C7E466888BBAB1C5C78 and https://deltalibraries.org/?wordfence_lh=1&hid=5B7332C6F3548C7E466888BBAB1C5C78
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=5B7332C6F3548C7E466888BBAB1C5C78 to https://deltalibraries.org/?wordfence_lh=1&hid=5B7332C6F3548C7E466888BBAB1C5C78
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=2944
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=2944 to https://deltalibraries.org/summer-reading-program/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=981364174F7AE4147C597694BCDE6A1A
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=981364174F7AE4147C597694BCDE6A1A and https://deltalibraries.org/?wordfence_lh=1&hid=981364174F7AE4147C597694BCDE6A1A
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=981364174F7AE4147C597694BCDE6A1A to https://deltalibraries.org/?wordfence_lh=1&hid=981364174F7AE4147C597694BCDE6A1A
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=3726
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=3726 to https://deltalibraries.org/story-walk/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=BD632AA3C66BFC21911BB81EEA46893E
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=BD632AA3C66BFC21911BB81EEA46893E and https://deltalibraries.org/?wordfence_lh=1&hid=BD632AA3C66BFC21911BB81EEA46893E
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=BD632AA3C66BFC21911BB81EEA46893E to https://deltalibraries.org/?wordfence_lh=1&hid=BD632AA3C66BFC21911BB81EEA46893E
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=20
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=20 to https://deltalibraries.org/adult-literacy/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=F776EF3D50B8F0EFE2337F97B5694FCA
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=F776EF3D50B8F0EFE2337F97B5694FCA and https://deltalibraries.org/?wordfence_lh=1&hid=F776EF3D50B8F0EFE2337F97B5694FCA
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=F776EF3D50B8F0EFE2337F97B5694FCA to https://deltalibraries.org/?wordfence_lh=1&hid=F776EF3D50B8F0EFE2337F97B5694FCA
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=27669
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=27669 to https://deltalibraries.org/business-resources/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=BECA56D5EACA4B3B703BB77D343C638E
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=BECA56D5EACA4B3B703BB77D343C638E and https://deltalibraries.org/?wordfence_lh=1&hid=BECA56D5EACA4B3B703BB77D343C638E
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=BECA56D5EACA4B3B703BB77D343C638E to https://deltalibraries.org/?wordfence_lh=1&hid=BECA56D5EACA4B3B703BB77D343C638E
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=3178
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=3178 to https://deltalibraries.org/resources-for-schools/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=4263F7317928F6D3001BD4B2A2535F30
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=4263F7317928F6D3001BD4B2A2535F30 and https://deltalibraries.org/?wordfence_lh=1&hid=4263F7317928F6D3001BD4B2A2535F30
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=4263F7317928F6D3001BD4B2A2535F30 to https://deltalibraries.org/?wordfence_lh=1&hid=4263F7317928F6D3001BD4B2A2535F30
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=10693
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=10693 to https://deltalibraries.org/homework-help/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=23F127B29B59280C674ED94C6CFC43D7
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=23F127B29B59280C674ED94C6CFC43D7 and https://deltalibraries.org/?wordfence_lh=1&hid=23F127B29B59280C674ED94C6CFC43D7
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=23F127B29B59280C674ED94C6CFC43D7 to https://deltalibraries.org/?wordfence_lh=1&hid=23F127B29B59280C674ED94C6CFC43D7
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=24433
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=24433 to https://deltalibraries.org/download-books/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=86FDF073EAD1661F4B6F0864703FFB14
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=86FDF073EAD1661F4B6F0864703FFB14 and https://deltalibraries.org/?wordfence_lh=1&hid=86FDF073EAD1661F4B6F0864703FFB14
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=86FDF073EAD1661F4B6F0864703FFB14 to https://deltalibraries.org/?wordfence_lh=1&hid=86FDF073EAD1661F4B6F0864703FFB14
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=46
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=46 to https://deltalibraries.org/download-music/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=82B5943E545B4038A5E1FD761B0D7CFD
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=82B5943E545B4038A5E1FD761B0D7CFD and https://deltalibraries.org/?wordfence_lh=1&hid=82B5943E545B4038A5E1FD761B0D7CFD
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=82B5943E545B4038A5E1FD761B0D7CFD to https://deltalibraries.org/?wordfence_lh=1&hid=82B5943E545B4038A5E1FD761B0D7CFD
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=2123
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=2123 to https://deltalibraries.org/watch-a-movie/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=3DAF6BB22CB4FAD384EBF41A8E40807A
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=3DAF6BB22CB4FAD384EBF41A8E40807A and https://deltalibraries.org/?wordfence_lh=1&hid=3DAF6BB22CB4FAD384EBF41A8E40807A
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=3DAF6BB22CB4FAD384EBF41A8E40807A to https://deltalibraries.org/?wordfence_lh=1&hid=3DAF6BB22CB4FAD384EBF41A8E40807A
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=2132
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=2132 to https://deltalibraries.org/read-a-magazine-or-newspaper/
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=48
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=48 to https://deltalibraries.org/take-a-class/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=330CFC03D24546CBA1E3AC9D48AB091F
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=330CFC03D24546CBA1E3AC9D48AB091F and https://deltalibraries.org/?wordfence_lh=1&hid=330CFC03D24546CBA1E3AC9D48AB091F
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=330CFC03D24546CBA1E3AC9D48AB091F to https://deltalibraries.org/?wordfence_lh=1&hid=330CFC03D24546CBA1E3AC9D48AB091F
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=50
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=50 to https://deltalibraries.org/do-research/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=2613B9C90B9810CD81508265617EEE19
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=2613B9C90B9810CD81508265617EEE19 and https://deltalibraries.org/?wordfence_lh=1&hid=2613B9C90B9810CD81508265617EEE19
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=2613B9C90B9810CD81508265617EEE19 to https://deltalibraries.org/?wordfence_lh=1&hid=2613B9C90B9810CD81508265617EEE19
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=5570
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=5570 to https://deltalibraries.org/library-cards/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=6614504139209D5EDBCE8CB0B3CDBA8D
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=6614504139209D5EDBCE8CB0B3CDBA8D and https://deltalibraries.org/?wordfence_lh=1&hid=6614504139209D5EDBCE8CB0B3CDBA8D
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=6614504139209D5EDBCE8CB0B3CDBA8D to https://deltalibraries.org/?wordfence_lh=1&hid=6614504139209D5EDBCE8CB0B3CDBA8D
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=54
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=54 to https://deltalibraries.org/interlibrary-loan/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=6BCF213585A49D22ED27C8F8865552D2
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=6BCF213585A49D22ED27C8F8865552D2 and https://deltalibraries.org/?wordfence_lh=1&hid=6BCF213585A49D22ED27C8F8865552D2
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=6BCF213585A49D22ED27C8F8865552D2 to https://deltalibraries.org/?wordfence_lh=1&hid=6BCF213585A49D22ED27C8F8865552D2
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=56
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=56 to https://deltalibraries.org/purchase-request/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=97ECA5C7A4C8435C31948D4AE8A2B122
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=97ECA5C7A4C8435C31948D4AE8A2B122 and https://deltalibraries.org/?wordfence_lh=1&hid=97ECA5C7A4C8435C31948D4AE8A2B122
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=97ECA5C7A4C8435C31948D4AE8A2B122 to https://deltalibraries.org/?wordfence_lh=1&hid=97ECA5C7A4C8435C31948D4AE8A2B122
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=11644
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=11644 to https://deltalibraries.org/recommended-reading/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=09D9014B518B18AD06A5B5AB00C1046F
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=09D9014B518B18AD06A5B5AB00C1046F and https://deltalibraries.org/?wordfence_lh=1&hid=09D9014B518B18AD06A5B5AB00C1046F
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=09D9014B518B18AD06A5B5AB00C1046F to https://deltalibraries.org/?wordfence_lh=1&hid=09D9014B518B18AD06A5B5AB00C1046F
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=60
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=60 to https://deltalibraries.org/delta-county-seed-library/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=2434E1748C1166E4304781D315714C60
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=2434E1748C1166E4304781D315714C60 and https://deltalibraries.org/?wordfence_lh=1&hid=2434E1748C1166E4304781D315714C60
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=2434E1748C1166E4304781D315714C60 to https://deltalibraries.org/?wordfence_lh=1&hid=2434E1748C1166E4304781D315714C60
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/contact/
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/contact/ to https://deltalibraries.org/contact-us/
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=24572
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=24572 to https://deltalibraries.org/3d-objects/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=0EEE13C5B2EBF155D87F9C7D68059F66
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=0EEE13C5B2EBF155D87F9C7D68059F66 and https://deltalibraries.org/?wordfence_lh=1&hid=0EEE13C5B2EBF155D87F9C7D68059F66
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=0EEE13C5B2EBF155D87F9C7D68059F66 to https://deltalibraries.org/?wordfence_lh=1&hid=0EEE13C5B2EBF155D87F9C7D68059F66
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=35361
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=35361 to https://deltalibraries.org/wireless-printing/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=DF5BE9D50B30F77FB4E25EC4A8FABFD2
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=DF5BE9D50B30F77FB4E25EC4A8FABFD2 and https://deltalibraries.org/?wordfence_lh=1&hid=DF5BE9D50B30F77FB4E25EC4A8FABFD2
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=DF5BE9D50B30F77FB4E25EC4A8FABFD2 to https://deltalibraries.org/?wordfence_lh=1&hid=DF5BE9D50B30F77FB4E25EC4A8FABFD2
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=3108
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=3108 to https://deltalibraries.org/check-out-colorado-state-parks/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=3C1F8737D2BCEC8F6FD47BD71F3872EF
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=3C1F8737D2BCEC8F6FD47BD71F3872EF and https://deltalibraries.org/?wordfence_lh=1&hid=3C1F8737D2BCEC8F6FD47BD71F3872EF
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=3C1F8737D2BCEC8F6FD47BD71F3872EF to https://deltalibraries.org/?wordfence_lh=1&hid=3C1F8737D2BCEC8F6FD47BD71F3872EF
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=18716
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=18716 to https://deltalibraries.org/gear-library/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=57266EB5C7645538AEF3601A8EEA36A5
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=57266EB5C7645538AEF3601A8EEA36A5 and https://deltalibraries.org/?wordfence_lh=1&hid=57266EB5C7645538AEF3601A8EEA36A5
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=57266EB5C7645538AEF3601A8EEA36A5 to https://deltalibraries.org/?wordfence_lh=1&hid=57266EB5C7645538AEF3601A8EEA36A5
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=10761
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=10761 to https://deltalibraries.org/tech-help/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=A1423E48DB7E3BB6FCE948BBEA6B821E
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=A1423E48DB7E3BB6FCE948BBEA6B821E and https://deltalibraries.org/?wordfence_lh=1&hid=A1423E48DB7E3BB6FCE948BBEA6B821E
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=A1423E48DB7E3BB6FCE948BBEA6B821E to https://deltalibraries.org/?wordfence_lh=1&hid=A1423E48DB7E3BB6FCE948BBEA6B821E
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=2892
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=2892 to https://deltalibraries.org/news/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=34D268151D86B33416473B02F453AB9C
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=34D268151D86B33416473B02F453AB9C and https://deltalibraries.org/?wordfence_lh=1&hid=34D268151D86B33416473B02F453AB9C
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=34D268151D86B33416473B02F453AB9C to https://deltalibraries.org/?wordfence_lh=1&hid=34D268151D86B33416473B02F453AB9C
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=325
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=325 to https://deltalibraries.org/support-us/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=3F1F6514D4DC546DC6F30A7A9133BB38
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=3F1F6514D4DC546DC6F30A7A9133BB38 and https://deltalibraries.org/?wordfence_lh=1&hid=3F1F6514D4DC546DC6F30A7A9133BB38
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=3F1F6514D4DC546DC6F30A7A9133BB38 to https://deltalibraries.org/?wordfence_lh=1&hid=3F1F6514D4DC546DC6F30A7A9133BB38
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=3037
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=3037 to https://deltalibraries.org/forms/renew-your-library-card/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=8075E57C1610620444E28BFA4F8467B2
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=8075E57C1610620444E28BFA4F8467B2 and https://deltalibraries.org/?wordfence_lh=1&hid=8075E57C1610620444E28BFA4F8467B2
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=8075E57C1610620444E28BFA4F8467B2 to https://deltalibraries.org/?wordfence_lh=1&hid=8075E57C1610620444E28BFA4F8467B2
+21:33:15	Warning: 	Moved Permanently for https://deltalibraries.org/?p=10061421
+21:33:15	Warning: 	File has moved from https://deltalibraries.org/?p=10061421 to https://deltalibraries.org/event/free-legal-clinic-2/2025-10-15/
+21:33:15	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=0C6FA3D9504B19FA11ED1BEB78CDEE73
+21:33:15	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=0C6FA3D9504B19FA11ED1BEB78CDEE73 and https://deltalibraries.org/?wordfence_lh=1&hid=0C6FA3D9504B19FA11ED1BEB78CDEE73
+21:33:15	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=0C6FA3D9504B19FA11ED1BEB78CDEE73 to https://deltalibraries.org/?wordfence_lh=1&hid=0C6FA3D9504B19FA11ED1BEB78CDEE73
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=4256
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=4256 to https://deltalibraries.org/venue/all-libraries/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=83D91AA9C0F95D0BC8B5D16E91E7562F
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=83D91AA9C0F95D0BC8B5D16E91E7562F and https://deltalibraries.org/?wordfence_lh=1&hid=83D91AA9C0F95D0BC8B5D16E91E7562F
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=83D91AA9C0F95D0BC8B5D16E91E7562F to https://deltalibraries.org/?wordfence_lh=1&hid=83D91AA9C0F95D0BC8B5D16E91E7562F
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=10050611
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=10050611 to https://deltalibraries.org/event/storytime-paonia-2/2025-10-16/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=976B8B2DFD86EA8F7FA452B5C8CBD0BF
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=976B8B2DFD86EA8F7FA452B5C8CBD0BF and https://deltalibraries.org/?wordfence_lh=1&hid=976B8B2DFD86EA8F7FA452B5C8CBD0BF
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=976B8B2DFD86EA8F7FA452B5C8CBD0BF to https://deltalibraries.org/?wordfence_lh=1&hid=976B8B2DFD86EA8F7FA452B5C8CBD0BF
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=831
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=831 to https://deltalibraries.org/venue/paonia-library/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=D2E685A86D9FFEE418A8A25B36B48630
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=D2E685A86D9FFEE418A8A25B36B48630 and https://deltalibraries.org/?wordfence_lh=1&hid=D2E685A86D9FFEE418A8A25B36B48630
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=D2E685A86D9FFEE418A8A25B36B48630 to https://deltalibraries.org/?wordfence_lh=1&hid=D2E685A86D9FFEE418A8A25B36B48630
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=103039
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=103039 to https://deltalibraries.org/event/third-thursday-coffee-in-crawford-with-joseph-colwell/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=C6E23896481EF3316F58377BFEBB176F
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=C6E23896481EF3316F58377BFEBB176F and https://deltalibraries.org/?wordfence_lh=1&hid=C6E23896481EF3316F58377BFEBB176F
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=C6E23896481EF3316F58377BFEBB176F to https://deltalibraries.org/?wordfence_lh=1&hid=C6E23896481EF3316F58377BFEBB176F
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=832
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=832 to https://deltalibraries.org/venue/crawford-library/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=CE6FA968330AF6AB9C6358BB6F0A76AC
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=CE6FA968330AF6AB9C6358BB6F0A76AC and https://deltalibraries.org/?wordfence_lh=1&hid=CE6FA968330AF6AB9C6358BB6F0A76AC
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=CE6FA968330AF6AB9C6358BB6F0A76AC to https://deltalibraries.org/?wordfence_lh=1&hid=CE6FA968330AF6AB9C6358BB6F0A76AC
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=10062704
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=10062704 to https://deltalibraries.org/event/delta-storytime-6/2025-10-16/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=BA4007B0E537FA8E049E3A3FFE215627
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=BA4007B0E537FA8E049E3A3FFE215627 and https://deltalibraries.org/?wordfence_lh=1&hid=BA4007B0E537FA8E049E3A3FFE215627
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=BA4007B0E537FA8E049E3A3FFE215627 to https://deltalibraries.org/?wordfence_lh=1&hid=BA4007B0E537FA8E049E3A3FFE215627
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=829
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=829 to https://deltalibraries.org/venue/delta-library/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=41DCFF09CB844C3DA00345BA4FF57AFB
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=41DCFF09CB844C3DA00345BA4FF57AFB and https://deltalibraries.org/?wordfence_lh=1&hid=41DCFF09CB844C3DA00345BA4FF57AFB
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=41DCFF09CB844C3DA00345BA4FF57AFB to https://deltalibraries.org/?wordfence_lh=1&hid=41DCFF09CB844C3DA00345BA4FF57AFB
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=372
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=372 to https://deltalibraries.org/about-us/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=D283C71146D325D1FEE5AC77828B68BB
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=D283C71146D325D1FEE5AC77828B68BB and https://deltalibraries.org/?wordfence_lh=1&hid=D283C71146D325D1FEE5AC77828B68BB
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=D283C71146D325D1FEE5AC77828B68BB to https://deltalibraries.org/?wordfence_lh=1&hid=D283C71146D325D1FEE5AC77828B68BB
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=66601
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=66601 to https://deltalibraries.org/accessibility/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=0F3834EFD39388A4D5472A4B82DE1570
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=0F3834EFD39388A4D5472A4B82DE1570 and https://deltalibraries.org/?wordfence_lh=1&hid=0F3834EFD39388A4D5472A4B82DE1570
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=0F3834EFD39388A4D5472A4B82DE1570 to https://deltalibraries.org/?wordfence_lh=1&hid=0F3834EFD39388A4D5472A4B82DE1570
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=378
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=378 to https://deltalibraries.org/board/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=5BA1F409C6B94AFEB3F6BDE14740E32F
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=5BA1F409C6B94AFEB3F6BDE14740E32F and https://deltalibraries.org/?wordfence_lh=1&hid=5BA1F409C6B94AFEB3F6BDE14740E32F
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=5BA1F409C6B94AFEB3F6BDE14740E32F to https://deltalibraries.org/?wordfence_lh=1&hid=5BA1F409C6B94AFEB3F6BDE14740E32F
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=44417
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=44417 to https://deltalibraries.org/foundation/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=EFAB2B521395E3AB49D3797D8C395A67
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=EFAB2B521395E3AB49D3797D8C395A67 and https://deltalibraries.org/?wordfence_lh=1&hid=EFAB2B521395E3AB49D3797D8C395A67
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=EFAB2B521395E3AB49D3797D8C395A67 to https://deltalibraries.org/?wordfence_lh=1&hid=EFAB2B521395E3AB49D3797D8C395A67
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=382
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=382 to https://deltalibraries.org/policies/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=B225E3B991B62E8C7A2DBCDBD55D1B9F
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=B225E3B991B62E8C7A2DBCDBD55D1B9F and https://deltalibraries.org/?wordfence_lh=1&hid=B225E3B991B62E8C7A2DBCDBD55D1B9F
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=B225E3B991B62E8C7A2DBCDBD55D1B9F to https://deltalibraries.org/?wordfence_lh=1&hid=B225E3B991B62E8C7A2DBCDBD55D1B9F
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=2973
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=2973 to https://deltalibraries.org/employment/
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?p=3044
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?p=3044 to https://deltalibraries.org/forms/patron-satisfaction-survey/
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=8615CC683A69F8DE42369DBB0ED07750
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=8615CC683A69F8DE42369DBB0ED07750 and https://deltalibraries.org/?wordfence_lh=1&hid=8615CC683A69F8DE42369DBB0ED07750
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=8615CC683A69F8DE42369DBB0ED07750 to https://deltalibraries.org/?wordfence_lh=1&hid=8615CC683A69F8DE42369DBB0ED07750
+21:33:16	Error: 	"No data (connection closed)" (-4) after 2 retries at link https://deltalibraries.org/xmlrpc.php?rsd (from https://deltalibraries.org/)
+21:33:16	Error: 	"No data (connection closed)" (-4) after 2 retries at link https://deltalibraries.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeltalibraries.org%2F (from https://deltalibraries.org/)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/tribe-tooltips@2x.2551ccda.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-search@2x.3419cb76.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-gear@2x.5f34e663.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-month@2x.65d104db.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-list@2x.19b336e7.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-week@2x.01274969.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-day@2x.dd22efdb.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-photo@2x.e898714f.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/icon-map@2x.97fa2308.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-full.css?ver=6.15.3)
+21:33:16	Error: 	"Not Found" (404) at link https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/images/tribe-theme-tooltips@2x.dd7a4c2e.png (from https://deltalibraries.org/wp-content/plugins/the-events-calendar/build/css/tribe-events-theme.css?ver=6.15.3)
+21:33:16	Warning: 	Moved Permanently for https://deltalibraries.org/?wordfence_lh=1%26hid=42CA3AEF91F57367C225B2E211869BBF
+21:33:16	Warning: 	File has moved from https://deltalibraries.org/?wordfence_lh=1%26hid=42CA3AEF91F57367C225B2E211869BBF to https://deltalibraries.org/?wordfence_lh=1%26hid%3D42CA3AEF91F57367C225B2E211869BBF
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=D0D5319B49E704408DEC8634845FE8F0
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=D0D5319B49E704408DEC8634845FE8F0 and https://deltalibraries.org/?wordfence_lh=1&hid=D0D5319B49E704408DEC8634845FE8F0
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=D0D5319B49E704408DEC8634845FE8F0 to https://deltalibraries.org/?wordfence_lh=1&hid=D0D5319B49E704408DEC8634845FE8F0
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=74BA6DF5B5A9D6111B89D79A07AFC931
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=74BA6DF5B5A9D6111B89D79A07AFC931 and https://deltalibraries.org/?wordfence_lh=1&hid=74BA6DF5B5A9D6111B89D79A07AFC931
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=74BA6DF5B5A9D6111B89D79A07AFC931 to https://deltalibraries.org/?wordfence_lh=1&hid=74BA6DF5B5A9D6111B89D79A07AFC931
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=92F0CFFA72EEFF85E6AE7A9F939570CF
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=92F0CFFA72EEFF85E6AE7A9F939570CF and https://deltalibraries.org/?wordfence_lh=1&hid=92F0CFFA72EEFF85E6AE7A9F939570CF
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=92F0CFFA72EEFF85E6AE7A9F939570CF to https://deltalibraries.org/?wordfence_lh=1&hid=92F0CFFA72EEFF85E6AE7A9F939570CF
+21:33:16	Warning: 	Moved Permanently for deltalibraries.org/?wordfence_lh=1&hid=66F069944B451C5DCEE9EB36CABC2C13
+21:33:16	Warning: 	Redirected link is identical because of 'URL Hack' option: deltalibraries.org/?wordfence_lh=1&hid=66F069944B451C5DCEE9EB36CABC2C13 and https://deltalibraries.org/?wordfence_lh=1&hid=66F069944B451C5DCEE9EB36CABC2C13
+21:33:16	Warning: 	File has moved from deltalibraries.org/?wordfence_lh=1&hid=66F069944B451C5DCEE9EB36CABC2C13 to https://deltalibraries.org/?wordfence_lh=1&hid=66F069944B451C5DCEE9EB36CABC2C13
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/month/2025-08/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/month/2025-08/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/month/2025-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/month/2025-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/closed-for-labor-day/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/closed-for-labor-day/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/101279/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/101279/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesday/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesday/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays-2/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays-2/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/council-of-teens/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/council-of-teens/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-02/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-02/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-knitters-2/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-knitters-2/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-storytime/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-storytime/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/cedaredge-storytime/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/cedaredge-storytime/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/coffee-at-the-library/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/coffee-at-the-library/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-book-club-2/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-book-club-2/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-tinker-time/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-tinker-time/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/paonia-literary-book-club-2/2025-09-03/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/paonia-literary-book-club-2/2025-09-03/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/storytime-paonia-2/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/storytime-paonia-2/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/paonia-daytime-book-club/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/paonia-daytime-book-club/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-lego-club/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-lego-club/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-zine-team/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-zine-team/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-04/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-04/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/series/outdoor-playgroup-at-delta-library/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/series/outdoor-playgroup-at-delta-library/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/paonia-open-mic/2025-09-05/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/paonia-open-mic/2025-09-05/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-06/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-06/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-06/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-06/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-06/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-06/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-county-scrabblers/2025-09-06/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-county-scrabblers/2025-09-06/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-06/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-06/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/basket-case-quilt-guilt-quilting-for-charities-3/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/basket-case-quilt-guilt-quilting-for-charities-3/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-crafters-4/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-crafters-4/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/series/talk-match-learn-a-steam-language-station/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/series/talk-match-learn-a-steam-language-station/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/101279/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/101279/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays-2/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays-2/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/council-of-teens/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/council-of-teens/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-speakers-series/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-speakers-series/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-09/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-09/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-storytime/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-storytime/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/cedaredge-storytime/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/cedaredge-storytime/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/coffee-at-the-library/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/coffee-at-the-library/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-tinker-time/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-tinker-time/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-lego-club/2025-09-10/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-lego-club/2025-09-10/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/felted-jewelry-and-bookmarks/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/felted-jewelry-and-bookmarks/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/storytime-paonia-2/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/storytime-paonia-2/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/cedaredge-lego-club/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/cedaredge-lego-club/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-lego-club/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-lego-club/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/theater-games-4/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/theater-games-4/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-11/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-11/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/talk-match-learn-a-steam-language-station/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/magic-the-gathering-game-club/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/magic-the-gathering-game-club/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/r-r-renew-and-recycle-at-cedaredge-library/2025-09-12/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/r-r-renew-and-recycle-at-cedaredge-library/2025-09-12/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-13/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-13/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-13/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/outdoor-playgroup-at-delta-library-2/2025-09-13/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/second-saturday-maker-meetup-3/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/second-saturday-maker-meetup-3/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-13/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-13/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-county-scrabblers/2025-09-13/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-county-scrabblers/2025-09-13/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-13/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-13/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/101279/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/101279/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesday-2/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesday-2/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays-2/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays-2/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/council-of-teens/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/council-of-teens/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-16/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-16/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-knitters/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-knitters/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-storytime/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-storytime/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/cedaredge-storytime/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/cedaredge-storytime/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/coffee-at-the-library/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/coffee-at-the-library/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-tinker-time/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-tinker-time/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/songwriters-club/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/songwriters-club/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/cedaredge-book-club-3/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/cedaredge-book-club-3/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/paonia-pm-book-club/2025-09-17/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/paonia-pm-book-club/2025-09-17/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/paonia-pm-book-club-3/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/paonia-pm-book-club-3/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/dcpld-board-of-trustees-meeting-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/dcpld-board-of-trustees-meeting-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/series/third-thursday-coffee-in-crawford/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/series/third-thursday-coffee-in-crawford/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/third-thursday-coffee-in-crawford-3/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/third-thursday-coffee-in-crawford-3/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/storytime-paonia-2/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/storytime-paonia-2/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-lego-club/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-lego-club/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-zine-team/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-zine-team/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/toastmasters-series-leadership-style/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/toastmasters-series-leadership-style/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-18/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-18/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-19/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-19/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/series/fall-into-reading-book-sale/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/series/fall-into-reading-book-sale/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/fall-into-reading-book-sale/2025-09-19/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/fall-into-reading-book-sale/2025-09-19/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/inspired-creations-series-mini-gift-boxes/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/inspired-creations-series-mini-gift-boxes/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-19/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-19/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-19/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-19/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-19/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-19/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-19/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-19/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/fall-into-reading-book-sale/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/fall-into-reading-book-sale/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/fiber-friends-knitting-group-3/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/fiber-friends-knitting-group-3/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-county-scrabblers/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-county-scrabblers/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-20/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-20/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/basket-case-quilt-guilt-quilting-for-charities-4/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/basket-case-quilt-guilt-quilting-for-charities-4/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-crafters-3/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-crafters-3/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/101279/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/101279/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-storytime-4-2/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tech-tuesdays-2/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tech-tuesdays-2/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/crawford-reads-a-community-book-club-2/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/crawford-reads-a-community-book-club-2/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/council-of-teens/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/council-of-teens/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-23/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/intermediate-advanced-english-classes-3/2025-09-23/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-storytime/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-storytime/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/cedaredge-storytime/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/cedaredge-storytime/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/coffee-at-the-library/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/coffee-at-the-library/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tinker-time/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tinker-time/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-tinker-time/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-tinker-time/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/hotchkiss-lego-club-3/2025-09-24/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/hotchkiss-lego-club-3/2025-09-24/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/author-talk-shelley-read-at-paonia-library/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/author-talk-shelley-read-at-paonia-library/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-storytime/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-storytime/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/storytime-paonia-2/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/storytime-paonia-2/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/tinker-time-2/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/tinker-time-2/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-lego-club/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-lego-club/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-25/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/esl-english-class-beginning-english/2025-09-25/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/series/harvest-festival-book-sale/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/series/harvest-festival-book-sale/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/harvest-festival-book-sale/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/harvest-festival-book-sale/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/digging-your-roots-genealogy-group/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/digging-your-roots-genealogy-group/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-26/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-26/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/falling-leaves-suncatchers/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/falling-leaves-suncatchers/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/harvest-festival-book-sale/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/harvest-festival-book-sale/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/story-starters-drop-in-program-2/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/pull-a-string-painting-kit/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/art-display-art-partners/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/art-display-art-partners/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/delta-county-scrabblers/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/delta-county-scrabblers/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/event/teen-video-game-days-2/2025-09-27/
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/event/teen-video-game-days-2/2025-09-27/ (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/month/2025-09/?ical=1
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/month/2025-09/?ical=1 (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+21:33:16	Warning: 	File not added due to mirror cancel: https://deltalibraries.org/events/month/2025-09/?outlook-ical=1
+21:33:16	Error: 	"mirror stopped by user" (-1) at link https://deltalibraries.org/events/month/2025-09/?outlook-ical=1 (from https://deltalibraries.org/events/month/2025-09/?shortcode=f6ed008c)
+
+HTTrack Website Copier/3.49-2 mirror complete in 21 minutes 2 seconds : 1852 links scanned, 1514 files written (306927840 bytes overall) [128550405 bytes received at 101862 bytes/sec], 221556012 bytes transferred using HTTP compression in 1078 files, ratio 17%, 15.3 requests per connection
+(222 errors, 477 warnings, 0 messages)
